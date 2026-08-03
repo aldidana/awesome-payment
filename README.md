@@ -15,6 +15,7 @@
 * [Paymentwall](https://www.paymentwall.com) - Paymentwall is a global digital content distribution and ecommerce platform for selling games, digital content, and subscriptions to end users.
 * [Paymill](https://www.paymill.com/) - Paymill offers you an online payment service, which makes the transactions in your online shop easy. Discover the innovative payment system from Paymill.
 * [Paypal](https://www.paypal.com) - PayPal is the faster, safer way to send money, make an online payment, receive money or set up a merchant account.
+* [PlanPacer](https://planpacer.com/) - PlanPacer adds instalment payment plans on top of Stripe. Create a plan, send a hosted checkout link, and it handles the schedule, retries and notifications.
 * [Recurly](https://recurly.com) - Recurly provides enterprise-class subscription billing management for thousands of businesses worldwide.
 * [Securion Pay](https://securionpay.com) - Increase your conversions with our payment gateway for online merchants. Enjoy the best experience, easiest integration and highest security.
 * [Splash](https://splashpayments.com/) - Custom payment solutions for platforms and marketplaces.
